@@ -1,0 +1,10 @@
+// Export all UI components for easy import
+export { default as Button } from './Button';
+export { default as Input } from './Input';
+export { default as Card } from './Card';
+export { default as Modal } from './Modal';
+export { default as Table } from './Table';
+export { default as Calendar } from './Calendar';
+export { default as StarRating } from './StarRating';
+export { default as Chart } from './Chart';
+export { default as StatCard } from './StatCard';
